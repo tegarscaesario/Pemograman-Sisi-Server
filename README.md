@@ -5,6 +5,9 @@ Dibangun dengan Django 5.2 dan PostgreSQL 17. Seluruh runtime dijalankan di Dock
 
 - **Minggu 4**: Django, ORM, Custom User, dan model inti LMS (Course, Lesson, Enrollment, Assignment, Submission).
 - **Minggu 5**: optimasi database (N+1 query, `select_related`, `prefetch_related`, `EXPLAIN`, dan index).
+- **Minggu 6**: REST API dengan Django Ninja (`catalog/api.py`, tes di `catalog/test_api.py`). Swagger UI: `http://localhost:8000/api/docs`.
+- **Minggu 7**: Authentication JWT, RBAC, dan Course Ownership (`users/security.py`, `auth.py`, `api.py`, `permissions.py`; tes di `catalog/test_auth.py`). Dokumentasi: [DOKUMENTASI_MODUL7.md](DOKUMENTASI_MODUL7.md). Wajib mengisi `JWT_SECRET` di `.env` (lihat `.env.example`).
+- **Minggu 8**: Authorization & Security untuk Enrollment, Lesson, Assignment, Submission (`catalog/api.py`, `users/permissions.py`; tes di `catalog/test_security_modul8.py`). Dokumentasi: [DOKUMENTASI_MODUL8.md](DOKUMENTASI_MODUL8.md), laporan: [docs/security-testing-modul8.md](docs/security-testing-modul8.md).
 
 ## Struktur Project
 
